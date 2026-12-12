@@ -35,25 +35,25 @@ header{padding:22px 0 0}
 .brand b{display:block;font:700 1.25rem/1.1 Fraunces,serif;color:var(--g)}.brand span{font-size:.9rem;color:var(--k2);font-weight:700}
 /* hero */
 .hero{padding:28px 0 56px;overflow:hidden}
-.hero .w{display:grid;gap:34px}
+.hero .w{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
 .hero::before{content:"";position:absolute;right:-120px;top:40px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,var(--s2),transparent 70%);z-index:0}
 .hero .w>*{position:relative;z-index:1}
 .price{display:flex;align-items:baseline;gap:10px;margin:22px 0 18px}
 .price small{font-weight:700;color:var(--m)}.price b{font:700 3.2rem/1 Fraunces,serif;color:var(--g)}
-.mock{position:relative;height:360px;max-width:440px;margin:0 auto;width:100%}
-.cover{position:absolute;width:44%;aspect-ratio:3/4.2;border-radius:14px;padding:14px 12px;color:#fff;box-shadow:var(--sh);display:flex;flex-direction:column;justify-content:space-between;font:700 .95rem/1.2 Fraunces,serif;animation:fl 6s ease-in-out infinite}
+.mock{position:relative;height:380px;max-width:440px;margin:0 auto;width:100%}
+.cover{position:absolute;width:44%;aspect-ratio:3/4.2;border-radius:14px;padding:14px 12px;color:#fff;box-shadow:var(--sh);display:flex;flex-direction:column;justify-content:flex-start;font:700 .85rem/1.2 Fraunces,serif;animation:fl 6s ease-in-out infinite;gap:6px}
 .cover small{font:700 .62rem Nunito;letter-spacing:.08em;opacity:.85}
-.cover svg{width:38px;height:38px;opacity:.9}
-.c1{left:2%;top:14%;background:linear-gradient(160deg,var(--g2),var(--g));transform:rotate(-7deg)}
-.c2{left:30%;top:0;background:linear-gradient(160deg,#8fae8c,#5f8a67);transform:rotate(2deg);animation-delay:-2s;z-index:2}
-.c3{right:2%;top:20%;background:linear-gradient(160deg,#f48a75,#d9644f);transform:rotate(8deg);animation-delay:-4s}
-.list{position:absolute;left:14%;bottom:0;width:62%;background:var(--o);border-radius:16px;box-shadow:var(--sh);padding:14px 16px;z-index:3;font-size:.84rem;border:1px solid var(--b)}
+.cover svg{width:34px;height:34px;opacity:.9;margin-top:auto}
+.v1{left:2%;top:14%;background:linear-gradient(160deg,var(--g2),var(--g));transform:rotate(-7deg)}
+.v2{left:30%;top:0;background:linear-gradient(160deg,#8fae8c,#5f8a67);transform:rotate(2deg);animation-delay:-2s;z-index:2}
+.v3{z-index:3;right:2%;top:20%;background:linear-gradient(160deg,#f48a75,#d9644f);transform:rotate(8deg);animation-delay:-4s}
+.list{position:absolute;left:14%;bottom:0;width:62%;background:var(--o);border-radius:16px;box-shadow:var(--sh);padding:14px 16px;z-index:4;font-size:.84rem;border:1px solid var(--b)}
 .list h4{margin:0 0 6px;font:700 .95rem Fraunces,serif;color:var(--g)}
 .chk{display:flex;align-items:center;gap:8px;padding:3px 0}.chk i{width:14px;height:14px;border:2px solid var(--g2);border-radius:4px;flex:none}.chk i.on{background:var(--g2)}
 @keyframes fl{50%{translate:0 -8px}}
 .ring{position:absolute;border-radius:50%;border:2px dashed var(--s2);width:90px;height:90px;right:6%;bottom:12%}
 /* cards */
-.grid{display:grid;gap:20px}
+.grid{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}.sub:empty{display:none}
 .card{background:var(--o);border-radius:var(--r);padding:26px;box-shadow:var(--sh);border:1px solid var(--b)}
 .pain .ic{width:64px;height:64px;border-radius:20px;background:var(--s);display:grid;place-items:center;margin-bottom:14px;color:var(--g2)}
 .pain .ic svg{width:34px;height:34px}
@@ -67,7 +67,7 @@ header{padding:22px 0 0}
 .bonus{background:linear-gradient(145deg,var(--g),var(--g2));color:#e9f1e6;border:0}
 .bonus h3,.bonus .part{color:#fff}.bonus .part{color:#ffc9bd}
 .bonus li::before{background-color:#ffc9bd}
-.tag{position:absolute;top:18px;right:-34px;background:var(--k);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.1em;padding:6px 44px;transform:rotate(35deg)}
+.tag{display:inline-block;background:var(--k);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.1em;padding:6px 14px;border-radius:999px;margin-bottom:12px}
 .paper{background:var(--o);color:var(--t);border-radius:16px;padding:18px;margin-top:20px;box-shadow:0 14px 28px -12px rgba(0,0,0,.4);transform:rotate(-1.5deg);font-size:.9rem}
 .paper h4{margin:0 0 8px;font:700 1.05rem Fraunces,serif;color:var(--g)}
 .paper b{display:block;font-size:.72rem;letter-spacing:.1em;color:var(--k2);margin:10px 0 2px}
@@ -125,6 +125,14 @@ body{padding-bottom:84px}
 .cover{font-size:1.05rem}
 }
 @media(min-width:1000px){.grid.c4{grid-template-columns:repeat(4,1fr)}.kit.grid{grid-template-columns:repeat(2,1fr)}.kit .bonus{grid-column:1/-1;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}.kit .bonus .paper{margin:0}}
+.btn{position:relative;overflow:hidden}.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-60%}100%{left:130%}}
+.floaty{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}.floaty i{position:absolute;bottom:-50px;font-style:normal;font-size:1.5rem;opacity:0;animation:rise 15s linear infinite}
+.floaty i:nth-child(1){left:3%}.floaty i:nth-child(2){left:90%;animation-delay:-3s}.floaty i:nth-child(3){left:8%;animation-delay:-6s}.floaty i:nth-child(4){left:94%;animation-delay:-9s}.floaty i:nth-child(5){left:2%;animation-delay:-11s}.floaty i:nth-child(6){left:86%;animation-delay:-13s}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.28}88%{opacity:.28}100%{transform:translateY(-820px) rotate(25deg);opacity:0}}
+.fin .w{position:relative;z-index:1}.seal{animation:fl 6s ease-in-out infinite}
+.rv.in .n{animation:pop .7s .15s both}@keyframes pop{0%{transform:scale(.5);opacity:0}70%{transform:scale(1.12)}100%{transform:none;opacity:.9}}
+.list .chk:last-child i{animation:tick 4s ease-in-out infinite}@keyframes tick{0%,40%{background:transparent}50%,90%{background:var(--g2)}100%{background:transparent}}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
@@ -144,7 +152,7 @@ body{padding-bottom:84px}
 <header><div class="w brand"><div class="logo">L</div><div><b>Lavínia</b><span>@laviniaemagrece</span></div></div></header>
 
 <main>
-<section class="hero"><div class="w">
+<section class="hero"><div class="floaty" aria-hidden="true"><i>🥑</i><i>🍓</i><i>🥕</i><i>🍋</i><i>🥬</i><i>🍵</i></div><div class="w">
  <div class="rv">
   <span class="badge">MAIS PRATICIDADE NA SUA SEMANA</span>
   <h1 style="margin-top:16px">7 dias de receitas organizadas, do café da manhã à janta!</h1>
@@ -155,9 +163,9 @@ body{padding-bottom:84px}
  </div>
  <div class="mock rv" aria-label="Ilustração dos materiais do Kit">
   <div class="ring"></div>
-  <div class="cover c1"><small>PARTE 1</small><svg><use href="#cal"/></svg><span>Guia de<br>7 Dias</span></div>
-  <div class="cover c2"><small>PARTE 2</small><svg><use href="#bowl"/></svg><span>Receitas<br>Práticas</span></div>
-  <div class="cover c3"><small>PARTE 3</small><svg><use href="#cup"/></svg><span>13 Receitas<br>Emagrecedoras</span></div>
+  <div class="cover v1"><small>PARTE 1</small><span>Guia de<br>7 Dias</span><svg><use href="#cal"/></svg></div>
+  <div class="cover v2"><small>PARTE 2</small><span>Receitas<br>Práticas</span><svg><use href="#bowl"/></svg></div>
+  <div class="cover v3"><small>PARTE 3</small><span>13 Receitas<br>Emagrecedoras</span><svg><use href="#cup"/></svg></div>
   <div class="list"><h4>Lista de Compras</h4>
    <div class="chk"><i class="on"></i>Hortifrúti</div><div class="chk"><i class="on"></i>Ovos e laticínios</div><div class="chk"><i></i>Mercearia e despensa</div></div>
  </div>
@@ -181,8 +189,8 @@ body{padding-bottom:84px}
   <div class="card rv"><span class="part">PARTE 2</span><h3>Receitas Práticas</h3><p>10 receitas + 1 bônus.</p>
    <ul><li>Comidas</li><li>Shakes</li><li>Chás</li><li>Sopas</li><li>Ingredientes e modo de preparo</li></ul></div>
   <div class="card rv" style="grid-column:1/-1"><span class="part">PARTE 3</span><h3>13 Receitas Emagrecedoras</h3><p>13 receitas de bebidas, sucos e chás, todas com ingredientes e modo de preparo.</p></div>
-  <div class="card bonus rv"><div class="tag">BÔNUS</div>
-   <div><span class="part">BÔNUS</span><h3>Lista de Compras Inteligente</h3><p>Planejada para 2 pessoas, durante 7 dias.</p>
+  <div class="card bonus rv">
+   <div><span class="tag">★ BÔNUS</span><br><h3>Lista de Compras Inteligente</h3><p>Planejada para 2 pessoas, durante 7 dias.</p>
    <ul><li>Cardápio semanal pronto</li><li>Lista dividida por setores: hortifrúti, açougue e peixaria, ovos e laticínios, mercearia e despensa</li><li>Quantidades calculadas</li><li>Caixinhas para marcar durante as compras</li><li>Dicas de preparo e conservação para evitar desperdício</li></ul></div>
    <div class="paper" aria-label="Exemplo ilustrativo da lista"><h4>Lista de Compras · 7 dias</h4><em style="font-size:.75rem;color:var(--m)">Ilustração do formato</em>
     <b>HORTIFRÚTI</b><div class="chk"><i class="on"></i>Item + quantidade</div><div class="chk"><i></i>Item + quantidade</div>
@@ -241,7 +249,7 @@ body{padding-bottom:84px}
  <div class="faq" id="faq"></div>
 </div></section>
 
-<section class="fin"><div class="w">
+<section class="fin"><div class="floaty" aria-hidden="true"><i>🥑</i><i>🍓</i><i>🥕</i><i>🍋</i><i>🥬</i><i>🍵</i></div><div class="w">
  <h2 class="rv">Sua semana pode começar com muito mais organização!</h2>
  <p style="max-width:560px;margin:0 auto 10px">Tenha suas receitas organizadas, suas ideias para as refeições e suas compras planejadas em um só lugar.</p>
  <div class="price"><small>Por apenas</small><b>R$ 5,99</b></div>
