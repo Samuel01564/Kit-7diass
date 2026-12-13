@@ -58,7 +58,50 @@ p{margin:0 0 14px}
 <div class="preco"><small>por apenas</small><b>R$ 19,90</b></div>
 <p class="um">Em 1 clique.</p>
 <div class="botoes" id="botoes-cakto">
-<!-- COLE AQUI O CODIGO DOS BOTOES CAKTO: DOWNSELL DESAFIO 19,90 -->
+
+ <div>
+ <meta charset="UTF-8">
+   <cakto-upsell-buttons>
+      <cakto-upsell-accept
+        bg-color="#0f7865"
+        text-color="#ffffff"
+        upsell-accept-url="https://kit7dias.vercel.app/upsell-low-carb"
+        offer-id="p7wmmz2"
+        app-base-url="https://app.cakto.com.br"
+        offer-type="downsell"
+        upsell-reject-url="https://kit7dias.vercel.app/obrigado"   
+      >
+        Sim, quero o desafio por R$19,90
+      </cakto-upsell-accept>
+      <cakto-upsell-reject
+        upsell-reject-url="https://kit7dias.vercel.app/obrigado"       
+      >
+        Não, obrigado 
+      </cakto-upsell-reject>
+    </cakto-upsell-buttons>  
+    
+
+     <!-- Descomente o código abaixo para estilzar o css dos botões -->
+      <!-- <style>
+          /* Botão de aceitar upsell */
+          cakto-upsell-accept::part(button) {
+              background-color: red;
+              color: white;
+              /* Ajuste do tamanho do botão 
+              Descomente o código abaixo para definir um tamanho customizado para o botão */
+              /* width: 100vw; */
+          }
+
+          /* Botão de rejeitar upsell */
+          cakto-upsell-reject::part(button) {
+              background-color: blue;
+              color: white;
+          }
+      </style> -->
+
+  <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+ </div>
+
 </div>
 <p class="nota">Pix ou cartão • Acesso imediato • Garantia de 7 dias</p>
 </section>
