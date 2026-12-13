@@ -133,6 +133,31 @@ body{padding-bottom:84px}
 .fin .w{position:relative;z-index:1}.seal{animation:fl 6s ease-in-out infinite}
 .rv.in .n{animation:pop .7s .15s both}@keyframes pop{0%{transform:scale(.5);opacity:0}70%{transform:scale(1.12)}100%{transform:none;opacity:.9}}
 .list .chk:last-child i{animation:tick 4s ease-in-out infinite}@keyframes tick{0%,40%{background:transparent}50%,90%{background:var(--g2)}100%{background:transparent}}
+#escolher-plano{scroll-margin-top:12px}button.btn{font-family:inherit;cursor:pointer;border:0}
+.btn.ghost{background:var(--o);color:var(--g);border:2px solid var(--g);box-shadow:none}.btn.ghost::after{display:none}
+.plans{background:linear-gradient(180deg,var(--c),#f1ead9)}
+.pg{display:grid;gap:26px;grid-template-columns:minmax(0,1fr);max-width:920px;margin:0 auto}
+.pl{display:flex;flex-direction:column;position:relative}.pl.full{order:-1;border:3px solid var(--g);background:linear-gradient(170deg,var(--o),var(--s));box-shadow:0 26px 44px -22px rgba(31,61,46,.55);padding-top:34px}
+.pn{font-weight:800;font-size:.8rem;letter-spacing:.1em;color:var(--k2)}.pr{margin:6px 0 10px}.pr b{font:700 3rem/1 Fraunces,serif;color:var(--g)}
+.pl ul{list-style:none;padding:0;margin:10px 0 20px;flex:1}.pl li,.mdl li{padding:6px 0 6px 30px;position:relative}
+.pl li::before,.mdl li::before{content:"✓";position:absolute;left:0;top:8px;width:20px;height:20px;border-radius:50%;background:var(--g);color:#fff;font-size:.72rem;display:grid;place-items:center}
+.pl li.sep{padding-left:0;font-weight:800;font-size:.76rem;letter-spacing:.09em;color:var(--k2);margin-top:8px}.pl li.sep::before{display:none}
+.ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--k);color:#fff;font-weight:800;font-size:.76rem;letter-spacing:.1em;padding:7px 16px;border-radius:999px;box-shadow:0 8px 16px -8px rgba(217,100,79,.8);white-space:nowrap}
+.save{display:inline-block;background:#fff3df;color:#6b4e1b;border:1px solid #f0d9ae;font-weight:800;font-size:.86rem;padding:6px 12px;border-radius:12px;margin-bottom:12px}
+.eco{max-width:920px;margin:28px auto 0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr);text-align:center;background:linear-gradient(145deg,var(--g),var(--g2));color:#e9f1e6;border-radius:var(--r);padding:24px 20px;box-shadow:var(--sh)}
+.eco b{display:block;font:700 1.9rem/1.1 Fraunces,serif;color:#fff}.eco .sv b{color:#ffc9bd}.eco span{font-size:.92rem}
+.cmp{width:100%;max-width:920px;margin:28px auto 0;border-collapse:separate;border-spacing:0;background:var(--o);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);font-size:.9rem;table-layout:fixed}
+.cmp th,.cmp td{padding:12px 8px;border-bottom:1px solid var(--b);text-align:center}.cmp tr:last-child>*{border-bottom:0}.cmp tbody th{text-align:left;font-weight:700;color:var(--g);padding-left:14px}.cmp thead th{background:var(--s);color:var(--g)}.cmp .hl{background:#eef4ea}.cmp thead .hl{background:var(--s2)}
+.cmp col:first-child{width:42%}.y::before{content:"";display:inline-block;width:18px;height:18px;margin-right:5px;vertical-align:-4px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}.o{color:var(--m)}.cmp .pz{font:700 1.05rem Fraunces,serif;color:var(--g)}
+.mo{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(20,40,30,.58);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);animation:fi .25s}.mo[hidden]{display:none}
+.md{outline:0;position:relative;background:linear-gradient(170deg,var(--o),#f4efe0);border-radius:26px;width:min(480px,100%);max-height:100%;overflow-y:auto;overscroll-behavior:contain;padding:30px 22px 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);text-align:center;animation:pi .4s cubic-bezier(.2,.9,.3,1.2)}
+.md h2{font-size:1.65rem;margin:12px 0 8px}.md p{margin:0 0 12px}.mdl{list-style:none;padding:0;margin:14px 0;text-align:left;background:var(--s);border-radius:16px;padding:10px 14px}.mdl li{font-weight:600;font-size:.95rem}
+.mi{width:44px;height:44px;margin:0 auto;color:var(--g2);background:var(--s);border-radius:50%;padding:9px}.mpr{margin:8px 0 6px}.mpr b{font:700 3.2rem/1 Fraunces,serif;color:var(--k2)}
+.mx{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--s);color:var(--g);cursor:pointer;display:grid;place-items:center}.mx svg{width:18px;height:18px}.mx:focus-visible,.lnk:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.lnk{display:block;margin-top:10px;padding:12px;min-height:44px;color:var(--m);font-size:.92rem;font-weight:600;text-decoration:underline}
+html.lock,html.lock body{overflow:hidden}@keyframes fi{from{opacity:0}}@keyframes pi{from{opacity:0;transform:translateY(24px) scale(.94)}}
+@media(max-width:767px){.bar{transition:transform .3s}.bar.off{transform:translateY(115%)}}
+@media(min-width:768px){.pg{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.pl.full{order:0}.eco{grid-template-columns:repeat(3,1fr);align-items:center}.cmp{font-size:1rem}}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
@@ -212,7 +237,7 @@ body{padding-bottom:84px}
 
 <section><div class="w">
  <h2 class="rv">Quer complementar seu Kit?</h2><p class="sub">Você também pode adicionar outros materiais diretamente no checkout, se quiser.</p>
- <div class="warn rv">Atenção: estes 4 materiais são OPCIONAIS e NÃO fazem parte do Kit principal. O valor de R$ 5,99 não inclui nenhum deles.</div>
+ <div class="warn rv">Atenção: estes 4 materiais são OPCIONAIS e NÃO fazem parte do Plano Básico de R$ 5,99. Eles já vêm incluídos no Plano Completo.</div>
  <div class="grid c4">
   <div class="card opt rv"><span class="pill">OPCIONAL</span><h3>Sucos Detox</h3><p>10 receitas</p><b class="p">+ R$ 5,00</b></div>
   <div class="card opt rv"><span class="pill">OPCIONAL</span><h3>Chás Naturais</h3><p>8 receitas</p><b class="p">+ R$ 5,00</b></div>
@@ -220,6 +245,33 @@ body{padding-bottom:84px}
   <div class="card opt rv"><span class="pill">OPCIONAL</span><h3>Almoço e Jantar Fit</h3><p>Mais de 20 receitas</p><b class="p">+ R$ 5,00</b></div>
  </div>
  <p class="note" style="text-align:center;margin-top:20px">Cada complemento custa R$ 5,00 e pode ser adicionado separadamente no checkout, conforme a disponibilidade apresentada pela plataforma.</p>
+</div></section>
+
+<section class="plans" id="escolher-plano"><div class="w">
+ <h2 class="rv">Escolha como você quer receber seu Kit!</h2><p class="sub">Você pode começar com o Kit completo ou aproveitar todos os materiais em um único pacote.</p>
+ <div class="pg">
+  <div class="card pl rv"><span class="pn">PLANO BÁSICO</span><div class="pr"><b>R$ 5,99</b></div>
+   <p>Para quem quer começar com o Kit completo e organizar os próximos 7 dias.</p>
+   <ul><li>Guia de 7 Dias</li><li>Receitas Práticas: 10 receitas + 1 bônus</li><li>13 Receitas Emagrecedoras</li><li>Bônus: Lista de Compras Inteligente</li></ul>
+   <p class="note" style="margin:0 0 16px">Os 4 complementos não estão incluídos. Você pode adicioná-los separadamente no checkout por R$ 5,00 cada.</p>
+   <button type="button" class="btn ghost full" id="go-basico" aria-haspopup="dialog">Quero o Plano Básico</button></div>
+  <div class="card pl full rv"><span class="ribbon">MAIS ESCOLHIDO</span><span class="pn">PLANO COMPLETO</span><div class="pr"><b>R$ 19,90</b></div>
+   <p><strong>Todos os materiais em uma única compra.</strong></p><div><span class="save">Economize R$ 6,09</span></div>
+   <p>Para quem quer receber o Kit completo e todos os materiais complementares em uma única compra.</p>
+   <ul><li class="sep">TUDO DO PLANO BÁSICO</li><li>Guia de 7 Dias</li><li>Receitas Práticas: 10 receitas + 1 bônus</li><li>13 Receitas Emagrecedoras</li><li>Bônus: Lista de Compras Inteligente</li><li class="sep">MAIS OS 4 COMPLEMENTOS</li><li>Sucos Detox — 10 receitas</li><li>Chás Naturais — 8 receitas</li><li>Salgados Fit — 20 receitas</li><li>Almoço e Jantar Fit — mais de 20 receitas</li></ul>
+   <a class="btn full" id="go-completo" href="#">Quero o Plano Completo</a></div>
+ </div>
+ <p class="note" style="text-align:center;margin-top:18px">Pix ou cartão • Acesso imediato após confirmação • Garantia de 7 dias, conforme as regras da plataforma</p>
+ <div class="eco rv"><div><span>Levando tudo separadamente, você pagaria</span><b>R$ 25,99</b></div><div><span>Com o Plano Completo, você recebe tudo por</span><b>R$ 19,90</b></div><div class="sv"><span>Economize escolhendo o Plano Completo</span><b>R$ 6,09</b></div></div>
+ <table class="cmp rv" aria-label="Comparação entre os planos"><colgroup><col><col><col></colgroup><thead><tr><th scope="col">Item</th><th scope="col">Básico</th><th scope="col" class="hl">Completo</th></tr></thead><tbody>
+  <tr><th scope="row">Kit 7 Dias em Casa</th><td class="y">Incluído</td><td class="y hl">Incluído</td></tr>
+  <tr><th scope="row">Lista de Compras Inteligente</th><td class="y">Incluída</td><td class="y hl">Incluída</td></tr>
+  <tr><th scope="row">Sucos Detox</th><td class="o">Opcional</td><td class="y hl">Incluído</td></tr>
+  <tr><th scope="row">Chás Naturais</th><td class="o">Opcional</td><td class="y hl">Incluído</td></tr>
+  <tr><th scope="row">Salgados Fit</th><td class="o">Opcional</td><td class="y hl">Incluído</td></tr>
+  <tr><th scope="row">Almoço e Jantar Fit</th><td class="o">Opcional</td><td class="y hl">Incluído</td></tr>
+  <tr><th scope="row">Preço</th><td class="pz">R$ 5,99</td><td class="pz hl">R$ 19,90</td></tr>
+ </tbody></table>
 </div></section>
 
 <section class="alt"><div class="w">
@@ -264,20 +316,50 @@ body{padding-bottom:84px}
 <p>Produto digital. Acesso pela área de membros após a confirmação do pagamento.</p>
 <p>Pagamento processado pela Cakto.</p></div></footer>
 
+<div class="mo" id="mo" hidden><div class="md" role="dialog" aria-modal="true" aria-labelledby="mt" tabindex="-1">
+ <button type="button" class="mx" id="mo-x" aria-label="Fechar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+ <svg class="mi" aria-hidden="true"><use href="#leaf"/></svg>
+ <span class="badge" style="margin-top:12px">UMA CONDIÇÃO ESPECIAL PARA VOCÊ</span>
+ <h2 id="mt">Que tal levar o Kit completo?</h2>
+ <p>Antes de finalizar, temos uma opção especial para você aproveitar todos os materiais de uma só vez!</p>
+ <ul class="mdl"><li>Kit 7 Dias em Casa completo</li><li>Bônus Lista de Compras Inteligente</li><li>Sucos Detox — 10 receitas</li><li>Chás Naturais — 8 receitas</li><li>Salgados Fit — 20 receitas</li><li>Almoço e Jantar Fit — mais de 20 receitas</li></ul>
+ <div class="mpr"><b>R$ 14,90</b></div>
+ <p class="note" style="margin-bottom:16px">Em vez de levar somente o Kit Básico, você pode adicionar todos os quatro complementos e receber o pacote completo por apenas R$ 14,90.</p>
+ <a class="btn full" id="mo-yes" href="#">SIM! QUERO O COMPLETO POR R$ 14,90</a>
+ <p class="note">Acesso à área de membros após a confirmação do pagamento.</p>
+ <a class="lnk" id="mo-no" href="#">Não, quero só o Plano Básico por R$ 5,99</a>
+</div></div>
+
 <div class="bar"><div><small>Kit 7 Dias em Casa</small><b>R$ 5,99</b></div><a class="btn buy" href="#">Quero meu Kit</a></div>
 
 <script>
-// ===== Configure aqui o link do checkout (único ponto) =====
-const CHECKOUT_URL = "https://pay.cakto.com.br/erdd2ga_1452529";
-// ============================================================
+// ===== Links dos checkouts (únicos pontos de configuração) =====
+const CHECKOUT_BASICO = "https://pay.cakto.com.br/erdd2ga_1452529";
+const CHECKOUT_COMPLETO = "https://pay.cakto.com.br/zefofoo_1460159";
+const CHECKOUT_COMPLETO_POPUP = "https://pay.cakto.com.br/qw8hw3k";
+// ================================================================
 (function(){
-  var keys=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"],href=CHECKOUT_URL;
-  try{
-    var cur=new URLSearchParams(location.search),u=new URL(CHECKOUT_URL);
-    keys.forEach(function(k){var v=cur.get(k);if(v)u.searchParams.set(k,v)});
-    href=u.toString();
-  }catch(e){}
-  document.querySelectorAll("a.buy").forEach(function(a){a.href=href;a.rel="noopener"});
+  var keys=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"];
+  function withUtm(base){try{var cur=new URLSearchParams(location.search),u=new URL(base);keys.forEach(function(k){var v=cur.get(k);if(v)u.searchParams.set(k,v)});return u.toString()}catch(e){return base}}
+  function $(s){return document.querySelector(s)}
+  var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  document.querySelectorAll("a.buy").forEach(function(a){a.href="#escolher-plano";a.addEventListener("click",function(e){e.preventDefault();$("#escolher-plano").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})})});
+  [["#go-completo",CHECKOUT_COMPLETO],["#mo-yes",CHECKOUT_COMPLETO_POPUP],["#mo-no",CHECKOUT_BASICO]].forEach(function(p){var a=$(p[0]);a.href=withUtm(p[1]);a.rel="noopener"});
+  var mo=$("#mo"),md=mo.querySelector(".md"),opener=null,root=document.documentElement;
+  function openM(b){opener=b;mo.hidden=false;root.classList.add("lock");md.scrollTop=0;md.focus({preventScroll:true})}
+  function closeM(){if(mo.hidden)return;mo.hidden=true;root.classList.remove("lock");if(opener)opener.focus()}
+  $("#go-basico").addEventListener("click",function(){openM(this)});
+  $("#mo-x").addEventListener("click",closeM);
+  mo.addEventListener("click",function(e){if(e.target===mo)closeM()});
+  document.addEventListener("keydown",function(e){
+    if(mo.hidden)return;
+    if(e.key==="Escape"){closeM();return}
+    if(e.key==="Tab"){var f=md.querySelectorAll("a[href],button"),a=f[0],z=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+      else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+  });
+  var bar=$(".bar");
+  if("IntersectionObserver" in window){new IntersectionObserver(function(es){bar.classList.toggle("off",es[0].isIntersecting)}).observe($("#escolher-plano"))}
 
   var faq=[
    ["Como eu recebo?","Após a confirmação do pagamento, você recebe acesso ao produto digital pela área de membros da plataforma."],
@@ -285,7 +367,7 @@ const CHECKOUT_URL = "https://pay.cakto.com.br/erdd2ga_1452529";
    ["Serve para iniciante?","Sim! O material apresenta receitas com ingredientes e modo de preparo, ajudando você a acompanhar cada preparação."],
    ["A lista de compras serve para quantas pessoas?","A Lista de Compras Inteligente foi planejada para 2 pessoas durante 7 dias."],
    ["Tem treino ou aplicativo?","Não. O Kit é exclusivamente de receitas e organização alimentar. Não inclui treinos, vídeos de exercícios ou aplicativo."],
-   ["Os complementos já vêm no Kit?","Não. Os quatro complementos são opcionais e podem ser adicionados separadamente no checkout por R$ 5,00 cada."],
+   ["Os complementos já vêm no Kit?","No Plano Básico, não: os quatro complementos são opcionais e podem ser adicionados separadamente no checkout por R$ 5,00 cada. No Plano Completo, os quatro já estão incluídos."],
    ["E se eu não gostar?","Você conta com 7 dias de garantia, conforme as regras da plataforma."]
   ],box=document.getElementById("faq");
   faq.forEach(function(f,i){
